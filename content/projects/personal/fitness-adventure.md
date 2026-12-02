@@ -1,56 +1,50 @@
 ---
-title: "Fitness RPG"
+title: "Fitness Hacker"
 date: 2026-02-15
+lastmod: 2026-12-02
 draft: false
 tags: ["swiftui", "personal-projects", "fitness"]
 categories: ["Projects"]
-description: "A grand adventure in health."
+description: "Your workouts are your swings. An iPhone game, on the App Store January 1, 2027."
 projectCategory: "personal"
 weight: 10
 aliases:
   - /projects/fitness-adventure/
 ---
 
-I’ve been building a small iOS app called **Fitness Adventure**.
+![The Gull under sail](/images/fitness-hacker/gull.jpg)
 
+**Fitness Hacker** is an iPhone game that runs on your training. It started
+here in February as *Fitness Adventure*, a quest RPG with levels and
+encounters. Over the year it was cut down to one idea.
 
----
+## How it works
 
-## The Idea
+Every workout pays swings: a ride, a run, a lift, a walk. Workouts from an
+Apple Watch, or any app that saves to Apple Health, come in on their own.
+Open the app and there is one thing to do: press the red button. Each press
+is one swing at the foe in front of you.
 
-I started building a SwiftUI app where:
+The foes stand along one long route through a hand-drawn pixel world:
+goblin sappers under a town wall, a witch's cottage, a salt cathedral, a
+haunted ship, a bone dragon on a tower roof. Six heroes walk it, each on
+their own road, meeting where the roads cross.
 
-- Workouts generate XP  
-- XP increases level  
-- Levels unlock abilities  
-- Quests trigger encounters  
-- Encounters reinforce effort  
+Nothing on the route is random, and nothing you earn is taken away. A slow
+week means fewer swings, not lost ground.
 
----
+The other half is the week. You plan it ahead, which workout on which day,
+because deciding in advance is what gets the workout done. A workout you
+promised pays more.
 
-## Try the Beta
+![Four screens: a boss fight, the week, what training paid, the bone dragon](/images/fitness-hacker/screens.jpg)
 
-If you're curious, the current beta build is available via TestFlight:
+## Try it
 
-👉 **[Join the Fitness Adventure Beta](https://testflight.apple.com/join/sXky1tGj)**
+It's on the App Store **January 1, 2027**: free to start, with one purchase
+to open the full route. Until then, the beta is on TestFlight:
 
-A few notes:
+👉 **[Join the Fitness Hacker beta](https://testflight.apple.com/join/sXky1tGj)**
 
-- iOS only
-- Expect rough edges
-- Progression balance is still evolving
-- Feedback is welcome
-
-This is an experimental build — not a polished App Store release.
-
-
----
-
-## What’s Next
-
-“Build 3” focuses on:
-
-- Expanding artifact quest logic  
-- Refining progression pacing  
-- Improving encounter balance  
-- Adding lightweight rule tests  
+Your Health data stays on your iPhone. There are no accounts, no ads and no
+tracking.
