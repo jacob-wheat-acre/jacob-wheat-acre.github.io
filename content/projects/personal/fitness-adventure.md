@@ -48,3 +48,5 @@ to open the full route. Until then, the beta is on TestFlight:
 
 Your Health data stays on your iPhone. There are no accounts, no ads and no
 tracking.
+
+More at the game's own page: **[Fitness Hacker by Red Fox Red Button](https://jacob-wheat-acre.github.io/redfoxredbutton/)**.
